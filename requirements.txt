@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+six
+scikit-learn
+sqlalchemy
+pymysql
+cryptography
+ipykernel
